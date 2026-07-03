@@ -1,15 +1,15 @@
-# Retail Demand Forecasting AI 🚀
+# Retail Demand Forecasting AI
 
-An end-to-end predictive deep learning application designed to forecast commercial product demand using historical retail transaction data. This project bridges the gap between complex sequential modeling and interactive user deployment by combining advanced recurrent neural networks with a clean web interface.
+An end-to-end predictive deep learning application designed to forecast commercial product demand using historical retail transaction data. This project bridges the gap between complex sequential modeling and interactive user deployment by combining advanced recurrent recurrent neural networks with a clean web interface.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 Accurate demand forecasting is a critical component of supply chain optimization, inventory management, and cost reduction. This project utilizes historical sales data to extract time-series features and predict future demand cycles. 
 
-By building and comparing two distinct deep learning architectures (**LSTM** and **GRU**), the system models complex, non-linear patterns and seasonal spikes inherent in retail environments.
+By building and comparing two distinct deep learning architectures (LSTM and GRU), the system models complex, non-linear patterns and seasonal spikes inherent in retail environments.
 
-## 🛠️ Tech Stack & Architecture
+## Tech Stack & Architecture
 
 - **Language:** Python 3.x
 - **Deep Learning Framework:** TensorFlow / Keras 
@@ -19,11 +19,12 @@ By building and comparing two distinct deep learning architectures (**LSTM** and
 
 ---
 
-## 🧠 Model Design & Data Pipeline
+## Model Design & Data Pipeline
 
-1. **Feature Engineering & Preprocessing:** - Handled missing data, aggregated transactions chronologically into uniform time intervals (e.g., daily/weekly sales).
+1. **Feature Engineering & Preprocessing:** 
+   - Handled missing data, aggregated transactions chronologically into uniform time intervals (e.g., daily/weekly sales).
    - Applied sequential windowing techniques to transform static historical rows into sliding windows suitable for supervised sequential learning.
-   - Utilized `MinMaxScaler` to normalize data ranges for stable neural network gradient descent.
+   - Utilized MinMaxScaler to normalize data ranges for stable neural network gradient descent.
 
 2. **Architectures Evaluated:**
    - **Long Short-Term Memory (LSTM):** Selected for its ability to capture long-term seasonal dependencies and mitigate the vanishing gradient problem across extended timelines.
@@ -31,16 +32,16 @@ By building and comparing two distinct deep learning architectures (**LSTM** and
 
 ---
 
-## 📊 Streamlit Web Dashboard Features
+## Streamlit Web Dashboard Features
 
-The predictive backend is integrated directly into a live **Streamlit dashboard**, allowing users to:
+The predictive backend is integrated directly into a live Streamlit dashboard, allowing users to:
 - **Visualize Historical Trends:** Interact with clean line charts analyzing past sales across different product segments and regions.
 - **Generate Real-Time Forecasts:** Trigger the trained LSTM/GRU models to output future demand trends dynamically.
 - **Compare Models:** View evaluation metrics side-by-side to understand accuracy trade-offs.
 
 ---
 
-## 📈 Evaluation & Insights
+## Evaluation & Insights
 The models were evaluated using standard regression and time-series metrics:
 - **Mean Absolute Error (MAE)**
 - **Root Mean Squared Error (RMSE)**
@@ -49,7 +50,7 @@ The models were evaluated using standard regression and time-series metrics:
 
 ---
 
-## 🚀 How to Run Locally
+## How to Run Locally
 
 ### 1. Clone the repository
 ```bash
